@@ -1,6 +1,8 @@
 {
   "version": "1.6.2",
   "url": "https://github.com/GT5YCON/elemento-rua-updates/releases/latest",
-  "notes": "Teste grátis de 3 dias e botão COMPRAR direto no plugin.",
+  "notes": "10 presets novos: Limpo Natural, Pop Polido, Rap na Cara, Trap Moderno, Funk Grave, Refrão Gigante, Voz Suave R&B, Ad-Libs Abertos, Voz Falada e Lo-Fi Escuro.",
+  "installerUrl": "https://github.com/GT5YCON/elemento-rua-updates/releases/download/v1.6.2/ELEMENTO_RUA_v1.6.2_Setup_Win64.exe",
+  "sha256": "f29d036aa16f8f4699823740049a3074dae4ca308ad521470a6552f259773c47",
   "buyUrl": "https://pulsemusicoficial.com.br/"
 }
