@@ -1,10 +1,9 @@
 {
-  "version": "1.8.0",
-  "url": "https://github.com/GT5YCON/elemento-rua-updates/releases/download/v1.8.0/ELEMENTO_RUA_v1.8.0_Setup_Win64.exe",
-  "notes": "Novo: TUNE (auto-tune sem atraso, com INPUT TYPE, KEY, SCALE, SPEED e HUMANIZE) e CHORUS limpo, sem chiado. Interface maior, com uma terceira fileira de módulos, e 2 presets novos.",
-  "installerUrl": "https://github.com/GT5YCON/elemento-rua-updates/releases/download/v1.8.0/ELEMENTO_RUA_v1.8.0_Setup_Win64.exe",
-  "sha256": "7a947bc6eaec0cfa67f0aeeaca6270edb50f9e65dfdedf9102a6a78aec11696f",
-  "minVersion": "1.8.0",
+  "version": "1.8.1",
+  "url": "https://github.com/GT5YCON/elemento-rua-updates/releases/download/v1.8.1/ELEMENTO_RUA_v1.8.1_Setup_Win64.exe",
+  "notes": "Atualização mais fácil: instala com o FL Studio aberto, sem telas de Avançar. Depois é só fechar e abrir o FL.",
+  "installerUrl": "https://github.com/GT5YCON/elemento-rua-updates/releases/download/v1.8.1/ELEMENTO_RUA_v1.8.1_Setup_Win64.exe",
+  "sha256": "ae8809082e2625700899c2728c30a69d66075f01c7a221d738c6c300629500ef",
+  "minVersion": "1.8.1",
   "buyUrl": "https://pulsemusicoficial.com.br/"
 }
-
